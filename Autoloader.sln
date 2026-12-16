@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35219.272
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Autoloader", "Autoloader\Autoloader.csproj", "{E18716DA-A22A-44C4-A1D0-9FDD688F6BEB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E18716DA-A22A-44C4-A1D0-9FDD688F6BEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E18716DA-A22A-44C4-A1D0-9FDD688F6BEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E18716DA-A22A-44C4-A1D0-9FDD688F6BEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E18716DA-A22A-44C4-A1D0-9FDD688F6BEB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F413F843-2AA6-43B8-BF7C-5903AA343665}
+	EndGlobalSection
+EndGlobal
